@@ -4,7 +4,7 @@
   "html_head": "<meta name=\"google-site-verification\" content=\"lN2QiGkVMzVhg7EGXzmdAz-R0a88tVTI0tIZhm_mrBg\" />\n<link rel=\"canonical\" href=\"https://rossowin-casino.co.uk/\">\n<meta property=\"og:locale\" content=\"en_GB\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"RossoWin Casino | Online Slots, Live Casino & Sports Betting\">\n<meta property=\"og:description\" content=\"Explore RossoWin Casino with thousands of slots, live dealer games and sports betting. Discover a €1,000,000 jackpot prize pool, tournaments and Early Payout.\">\n<meta property=\"og:url\" content=\"https://rossowin-casino.co.uk/\">\n<meta property=\"og:site_name\" content= \"RossoWin Casino\">\n",
   "template": "tupchiy",
   "language_code": "en-GB",
-  "allow_indexing": false,
+  "allow_indexing": true,
   "redirect_404s_to_homepage": true,
   "use_www_version": false,
   "breadcrumbs": true,
@@ -496,8 +496,8 @@
     }
   ],
   "url": "rossowin-casino.co.uk",
-  "_generated_at": "2026-12-02T10:53:14.147Z",
+  "_generated_at": "2026-12-02T13:31:11.397Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-02T10:53:14.979Z",
-  "_deploy_trigger": "7da4x"
+  "_last_deploy": "2026-12-02T13:31:12.162Z",
+  "_deploy_trigger": "8vh67cr"
 }
